@@ -1,0 +1,1005 @@
+{
+  "assets": [
+    {
+      "contentType": "font/woff2",
+      "id": "4d9934aff2946ec1",
+      "kind": "font",
+      "name": "0484562807a97172-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4d9934aff2946ec1.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/0484562807a97172-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "83e674199081b242",
+      "kind": "font",
+      "name": "04c5b1b4c5e9a72f-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/83e674199081b242.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/04c5b1b4c5e9a72f-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "7a08caeff20d7cb0",
+      "kind": "font",
+      "name": "065970b0419f2d1f-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/7a08caeff20d7cb0.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/065970b0419f2d1f-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "ecf67908eb914e90",
+      "kind": "font",
+      "name": "0dde22bb3ed97575-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/ecf67908eb914e90.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/0dde22bb3ed97575-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "dac4562a337997c3",
+      "kind": "font",
+      "name": "1515c7cdd73adb35-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/dac4562a337997c3.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/1515c7cdd73adb35-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "bacf9f0d816f4945",
+      "kind": "font",
+      "name": "0f8c2d126d0a1b4f-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/bacf9f0d816f4945.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/0f8c2d126d0a1b4f-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "036554612d5642b3",
+      "kind": "font",
+      "name": "1a7f2dd9ff886af4-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/036554612d5642b3.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/1a7f2dd9ff886af4-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "fa50f78896213634",
+      "kind": "font",
+      "name": "1b695a8844315832-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/fa50f78896213634.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/1b695a8844315832-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "dc34a49a8567d23a",
+      "kind": "font",
+      "name": "1d4eaed977255102-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/dc34a49a8567d23a.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/1d4eaed977255102-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "3ef1df19283c70c4",
+      "kind": "font",
+      "name": "22dfb08aa4701a0a-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/3ef1df19283c70c4.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/22dfb08aa4701a0a-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "ec6265f1c058a77e",
+      "kind": "font",
+      "name": "25ab8995c98996d7-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/ec6265f1c058a77e.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/25ab8995c98996d7-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "2c714c6e2f0a24b3",
+      "kind": "font",
+      "name": "36966cca54120369-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/2c714c6e2f0a24b3.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/36966cca54120369-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "4146ba72b09f1c1a",
+      "kind": "font",
+      "name": "35f3de0ebb1cfc70-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4146ba72b09f1c1a.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/35f3de0ebb1cfc70-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "b7e098afe8b4907b",
+      "kind": "font",
+      "name": "3d7692db43eb99e2-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/b7e098afe8b4907b.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/3d7692db43eb99e2-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "146e1100f8b261f8",
+      "kind": "font",
+      "name": "3dda40c7c4bb2f72-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/146e1100f8b261f8.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/3dda40c7c4bb2f72-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "0d14ab3ca3a87ed2",
+      "kind": "font",
+      "name": "464d1fb70747324d-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/0d14ab3ca3a87ed2.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/464d1fb70747324d-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "93677c318bff3892",
+      "kind": "font",
+      "name": "586e57b3d60ee73a-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/93677c318bff3892.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/586e57b3d60ee73a-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "c1bec7b5de6f7b0d",
+      "kind": "font",
+      "name": "5d8150c9c1980af3-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/c1bec7b5de6f7b0d.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/5d8150c9c1980af3-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "7c36c5e4b443ce37",
+      "kind": "font",
+      "name": "5ece437c7024c161-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/7c36c5e4b443ce37.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/5ece437c7024c161-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "336788b2ba5eefc0",
+      "kind": "font",
+      "name": "62a3c74fa0e47362-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/336788b2ba5eefc0.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/62a3c74fa0e47362-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "3ea5f6cec99f5f88",
+      "kind": "font",
+      "name": "636a5ac981f94f8b-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/3ea5f6cec99f5f88.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/636a5ac981f94f8b-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "4e92d7229b3f5965",
+      "kind": "font",
+      "name": "645c8baa60e8d1e5-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4e92d7229b3f5965.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/645c8baa60e8d1e5-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "784ea0c9bfb16af9",
+      "kind": "font",
+      "name": "67d05234e2c78330-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/784ea0c9bfb16af9.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/67d05234e2c78330-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "9ad54c3ed84a71a9",
+      "kind": "font",
+      "name": "81c3f87001143fcd-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9ad54c3ed84a71a9.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/81c3f87001143fcd-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "890a8454b04585d4",
+      "kind": "font",
+      "name": "8201559e247ad180-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/890a8454b04585d4.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/8201559e247ad180-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "8b89ebeea64c9ce8",
+      "kind": "font",
+      "name": "8247d8d2a376ae43-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/8b89ebeea64c9ce8.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/8247d8d2a376ae43-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "321fcae03ab39faa",
+      "kind": "font",
+      "name": "8760c4774489e4ba-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/321fcae03ab39faa.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/8760c4774489e4ba-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "6522ed70aff228a0",
+      "kind": "font",
+      "name": "8888a3826f4a3af4-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/6522ed70aff228a0.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/8888a3826f4a3af4-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "8e68c5add2ccf91f",
+      "kind": "font",
+      "name": "89362aa296165c6d-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/8e68c5add2ccf91f.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/89362aa296165c6d-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "2c27807b04fe608d",
+      "kind": "font",
+      "name": "8aafac40489f2c96-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/2c27807b04fe608d.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/8aafac40489f2c96-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "71d8895ba04feb5c",
+      "kind": "font",
+      "name": "8ebc6e9dde468c4a-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/71d8895ba04feb5c.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/8ebc6e9dde468c4a-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "9d391bc9a3938e82",
+      "kind": "font",
+      "name": "91d8c498addb5a8f-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9d391bc9a3938e82.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/91d8c498addb5a8f-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "09d8910f9fefa756",
+      "kind": "font",
+      "name": "9cc5b37ab1350db7-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/09d8910f9fefa756.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/9cc5b37ab1350db7-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "7b0968af9b82c30f",
+      "kind": "font",
+      "name": "9e7b0a821b9dfcb4-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/7b0968af9b82c30f.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/9e7b0a821b9dfcb4-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "855fca7243725e93",
+      "kind": "font",
+      "name": "9fabb9c65b63d798-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/855fca7243725e93.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/9fabb9c65b63d798-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "c43ba4d1d1aeee73",
+      "kind": "font",
+      "name": "a1386beebedccca4-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/c43ba4d1d1aeee73.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/a1386beebedccca4-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "ad5dce701dfa4779",
+      "kind": "font",
+      "name": "b7387a63dd068245-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/ad5dce701dfa4779.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/b7387a63dd068245-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "af9d63fd334d858f",
+      "kind": "font",
+      "name": "b957ea75a84b6ea7-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/af9d63fd334d858f.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/b957ea75a84b6ea7-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "b069e485e13cb7ec",
+      "kind": "font",
+      "name": "bc22be99fc611e8c-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/b069e485e13cb7ec.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/bc22be99fc611e8c-s.p.otf"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "8427752e68e07ca1",
+      "kind": "font",
+      "name": "bc73a5cc12055892-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/8427752e68e07ca1.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/bc73a5cc12055892-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "cad3e8b2039a5120",
+      "kind": "font",
+      "name": "c3bc380753a8436c-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/cad3e8b2039a5120.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/c3bc380753a8436c-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "1bffefc2375cd486",
+      "kind": "font",
+      "name": "c6f81e539d11fc99-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/1bffefc2375cd486.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/c6f81e539d11fc99-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "d1814fdf1d35788f",
+      "kind": "font",
+      "name": "ce0740f2d8afebec-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/d1814fdf1d35788f.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/ce0740f2d8afebec-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "d538f9b63ea872c5",
+      "kind": "font",
+      "name": "e11f95d95ac59fa4-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/d538f9b63ea872c5.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/e11f95d95ac59fa4-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "49c9036fca7d78bd",
+      "kind": "font",
+      "name": "d16dea9e093cd027-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/49c9036fca7d78bd.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/d16dea9e093cd027-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "eb97ec41810a512a",
+      "kind": "font",
+      "name": "e1aab0933260df4d-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/eb97ec41810a512a.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/e1aab0933260df4d-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "61154aa9eb17e012",
+      "kind": "font",
+      "name": "e270c9fc4fe96f5a-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/61154aa9eb17e012.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/e270c9fc4fe96f5a-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "e85c6a4c316ae9a4",
+      "kind": "font",
+      "name": "e6099e249fd938cc-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/e85c6a4c316ae9a4.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/e6099e249fd938cc-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "cba41a992f687c41",
+      "kind": "font",
+      "name": "eafabf029ad39a43-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/cba41a992f687c41.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/eafabf029ad39a43-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "ce9c1068e6eabe61",
+      "kind": "font",
+      "name": "f10b8e9d91f3edcb-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/ce9c1068e6eabe61.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/f10b8e9d91f3edcb-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "89555779684ce144",
+      "kind": "font",
+      "name": "f3f7e95f2dbc4fe4-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/89555779684ce144.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/f3f7e95f2dbc4fe4-s.p.woff2"
+    },
+    {
+      "contentType": "font/otf",
+      "id": "cf68793f00219a91",
+      "kind": "font",
+      "name": "f4708b08a24b654b-s.p.otf",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/cf68793f00219a91.otf",
+      "url": "https://www.hustlyspace.com/_next/static/media/f4708b08a24b654b-s.p.otf"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "12c080c3537e195f",
+      "kind": "font",
+      "name": "f9e1dbe9676d9bb6-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/12c080c3537e195f.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/f9e1dbe9676d9bb6-s.p.woff2"
+    },
+    {
+      "contentType": "font/woff2",
+      "id": "374359e22d66a87e",
+      "kind": "font",
+      "name": "fe0777f1195381cb-s.p.woff2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/374359e22d66a87e.woff2",
+      "url": "https://www.hustlyspace.com/_next/static/media/fe0777f1195381cb-s.p.woff2"
+    },
+    {
+      "contentType": "text/css",
+      "id": "6cb5ae738770dab4",
+      "kind": "stylesheet",
+      "name": "aa146c396a00c988.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/6cb5ae738770dab4.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/aa146c396a00c988.css"
+    },
+    {
+      "contentType": "text/css",
+      "id": "c9112b6b0fc6492a",
+      "kind": "stylesheet",
+      "name": "24383c423798d6c1.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/c9112b6b0fc6492a.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/24383c423798d6c1.css"
+    },
+    {
+      "contentType": "text/css",
+      "id": "f3dde50ff52b97a2",
+      "kind": "stylesheet",
+      "name": "e8de6bdf73f2b005.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/f3dde50ff52b97a2.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/e8de6bdf73f2b005.css"
+    },
+    {
+      "contentType": "text/css",
+      "id": "1e5a795f09730c19",
+      "kind": "stylesheet",
+      "name": "36231336ace084dc.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/1e5a795f09730c19.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/36231336ace084dc.css"
+    },
+    {
+      "contentType": "text/css",
+      "id": "23774fe011cd597b",
+      "kind": "stylesheet",
+      "name": "8c28f22f3d927070.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/23774fe011cd597b.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/8c28f22f3d927070.css"
+    },
+    {
+      "contentType": "text/css",
+      "id": "93a4d37b3ba5fb2e",
+      "kind": "stylesheet",
+      "name": "801b4eee86e8360b.css",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/93a4d37b3ba5fb2e.css",
+      "url": "https://www.hustlyspace.com/_next/static/css/801b4eee86e8360b.css"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "36c1a582e91fab67",
+      "kind": "image",
+      "name": "logo.19e74d23.svg",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/36c1a582e91fab67.svg",
+      "url": "https://www.hustlyspace.com/_next/static/media/logo.19e74d23.svg"
+    },
+    {
+      "contentType": "image/png",
+      "id": "30f78655b7573726",
+      "kind": "image",
+      "name": "avatar_mxeplo6vd6d4.png",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/30f78655b7573726.png",
+      "url": "https://files.hustlyspace.com/profile_pictures/avatar_mxeplo6vd6d4.png"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "ea9baac4302344a9",
+      "kind": "image",
+      "name": "tips.jpg",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/ea9baac4302344a9.jpg",
+      "url": "https://www.hustlyspace.com/images/tips.jpg"
+    },
+    {
+      "contentType": "image/png",
+      "id": "4277a30918b64c6e",
+      "kind": "image",
+      "name": "competition-0dcc2ae0-american-computer-science-league-acsl-2026-2027.png",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4277a30918b64c6e.png",
+      "url": "https://files.hustlyspace.com/uploads/competition-0dcc2ae0-american-computer-science-league-acsl-2026-2027.png"
+    },
+    {
+      "contentType": "image/webp",
+      "id": "8714bc08675f119a",
+      "kind": "image",
+      "name": "image_mwagzo3841ab-contestimage.webp",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/8714bc08675f119a.webp",
+      "url": "https://files.hustlyspace.com/uploads/image_mwagzo3841ab-contestimage.webp"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "670595190c5af368",
+      "kind": "image",
+      "name": "competition-59852af0-hir-academic-writing-contest-2026.jpg",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/670595190c5af368.jpg",
+      "url": "https://files.hustlyspace.com/uploads/competition-59852af0-hir-academic-writing-contest-2026.jpg"
+    },
+    {
+      "contentType": "image/png",
+      "id": "cc7fc6d2d6c6c6b9",
+      "kind": "image",
+      "name": "competition-9a2852c8-mit-50k-vietnam-entrepreneurship-competition.png",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/cc7fc6d2d6c6c6b9.png",
+      "url": "https://files.hustlyspace.com/uploads/competition-9a2852c8-mit-50k-vietnam-entrepreneurship-competition.png"
+    },
+    {
+      "contentType": "image/jpeg",
+      "id": "46017d6b083b5fb8",
+      "kind": "image",
+      "name": "competition-263d26bb-the-diamond-challenge-2026-2027.jpg",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/46017d6b083b5fb8.jpg",
+      "url": "https://files.hustlyspace.com/uploads/competition-263d26bb-the-diamond-challenge-2026-2027.jpg"
+    },
+    {
+      "contentType": "image/png",
+      "id": "9502a22bd3771da5",
+      "kind": "image",
+      "name": "competition-ce51ba35-blue-ocean-student-entrepreneur-competition.png",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9502a22bd3771da5.png",
+      "url": "https://files.hustlyspace.com/uploads/competition-ce51ba35-blue-ocean-student-entrepreneur-competition.png"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "4d3ea613400dbc18",
+      "kind": "image",
+      "name": "svg-1",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4d3ea613400dbc18.svg",
+      "url": "inline-svg:4d3ea613400dbc18"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2b570d7a3954d897",
+      "kind": "image",
+      "name": "svg-2",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/2b570d7a3954d897.svg",
+      "url": "inline-svg:2b570d7a3954d897"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "c2790a06a402ae20",
+      "kind": "image",
+      "name": "svg-3",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/c2790a06a402ae20.svg",
+      "url": "inline-svg:c2790a06a402ae20"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "d22bc21872d7bf64",
+      "kind": "image",
+      "name": "svg-4",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/d22bc21872d7bf64.svg",
+      "url": "inline-svg:d22bc21872d7bf64"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "94ea6977e83435ba",
+      "kind": "image",
+      "name": "svg-5",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/94ea6977e83435ba.svg",
+      "url": "inline-svg:94ea6977e83435ba"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "72f265a66f051aec",
+      "kind": "image",
+      "name": "svg-6",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/72f265a66f051aec.svg",
+      "url": "inline-svg:72f265a66f051aec"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "7a71acbb199d48e3",
+      "kind": "image",
+      "name": "svg-7",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/7a71acbb199d48e3.svg",
+      "url": "inline-svg:7a71acbb199d48e3"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "020a5a8e58e3d2e5",
+      "kind": "image",
+      "name": "svg-8",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/020a5a8e58e3d2e5.svg",
+      "url": "inline-svg:020a5a8e58e3d2e5"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "19abccdcd20bd4e3",
+      "kind": "image",
+      "name": "svg-9",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/19abccdcd20bd4e3.svg",
+      "url": "inline-svg:19abccdcd20bd4e3"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "878d55ccd1c52250",
+      "kind": "image",
+      "name": "svg-10",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/878d55ccd1c52250.svg",
+      "url": "inline-svg:878d55ccd1c52250"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "201b82dcaaddbf3c",
+      "kind": "image",
+      "name": "svg-11",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/201b82dcaaddbf3c.svg",
+      "url": "inline-svg:201b82dcaaddbf3c"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "10b537748e63d589",
+      "kind": "image",
+      "name": "svg-12",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/10b537748e63d589.svg",
+      "url": "inline-svg:10b537748e63d589"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "018d5d326ebccdb9",
+      "kind": "image",
+      "name": "svg-13",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/018d5d326ebccdb9.svg",
+      "url": "inline-svg:018d5d326ebccdb9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "9fe9883abb5533ca",
+      "kind": "image",
+      "name": "svg-14",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9fe9883abb5533ca.svg",
+      "url": "inline-svg:9fe9883abb5533ca"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "0acfd182a71c99c0",
+      "kind": "image",
+      "name": "svg-15",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/0acfd182a71c99c0.svg",
+      "url": "inline-svg:0acfd182a71c99c0"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "5a30ee3a4c9e7f64",
+      "kind": "image",
+      "name": "svg-16",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/5a30ee3a4c9e7f64.svg",
+      "url": "inline-svg:5a30ee3a4c9e7f64"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "0ecf0c4c63d00f2c",
+      "kind": "image",
+      "name": "svg-17",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/0ecf0c4c63d00f2c.svg",
+      "url": "inline-svg:0ecf0c4c63d00f2c"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "bf66646b7b3c4421",
+      "kind": "image",
+      "name": "svg-18",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/bf66646b7b3c4421.svg",
+      "url": "inline-svg:bf66646b7b3c4421"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "0fb4bf589ae9bf35",
+      "kind": "image",
+      "name": "svg-19",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/0fb4bf589ae9bf35.svg",
+      "url": "inline-svg:0fb4bf589ae9bf35"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "804e3966d10cbaa5",
+      "kind": "image",
+      "name": "svg-20",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/804e3966d10cbaa5.svg",
+      "url": "inline-svg:804e3966d10cbaa5"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "03b512002c99f957",
+      "kind": "image",
+      "name": "svg-21",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/03b512002c99f957.svg",
+      "url": "inline-svg:03b512002c99f957"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "3667d1bf51c71be9",
+      "kind": "image",
+      "name": "svg-22",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/3667d1bf51c71be9.svg",
+      "url": "inline-svg:3667d1bf51c71be9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "cd43f9a89095bf2d",
+      "kind": "image",
+      "name": "svg-23",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/cd43f9a89095bf2d.svg",
+      "url": "inline-svg:cd43f9a89095bf2d"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "635a5bc6253d6e29",
+      "kind": "image",
+      "name": "svg-24",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/635a5bc6253d6e29.svg",
+      "url": "inline-svg:635a5bc6253d6e29"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "19823deb85c1ccf6",
+      "kind": "image",
+      "name": "svg-25",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/19823deb85c1ccf6.svg",
+      "url": "inline-svg:19823deb85c1ccf6"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "d14204d548d44fa4",
+      "kind": "image",
+      "name": "svg-26",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/d14204d548d44fa4.svg",
+      "url": "inline-svg:d14204d548d44fa4"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2ec586355e3b7109",
+      "kind": "image",
+      "name": "svg-27",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/2ec586355e3b7109.svg",
+      "url": "inline-svg:2ec586355e3b7109"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "211e9b70cc65d98c",
+      "kind": "image",
+      "name": "svg-28",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/211e9b70cc65d98c.svg",
+      "url": "inline-svg:211e9b70cc65d98c"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "18cdb9d5b833e227",
+      "kind": "image",
+      "name": "svg-29",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/18cdb9d5b833e227.svg",
+      "url": "inline-svg:18cdb9d5b833e227"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e3976e275e900728",
+      "kind": "image",
+      "name": "svg-30",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/e3976e275e900728.svg",
+      "url": "inline-svg:e3976e275e900728"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "4ac3530f1f418ff7",
+      "kind": "image",
+      "name": "svg-31",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/4ac3530f1f418ff7.svg",
+      "url": "inline-svg:4ac3530f1f418ff7"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "73807249836e08af",
+      "kind": "image",
+      "name": "svg-32",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/73807249836e08af.svg",
+      "url": "inline-svg:73807249836e08af"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "9d0d6aa61d4718ad",
+      "kind": "image",
+      "name": "svg-33",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9d0d6aa61d4718ad.svg",
+      "url": "inline-svg:9d0d6aa61d4718ad"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "17396080395fd0f0",
+      "kind": "image",
+      "name": "svg-34",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/17396080395fd0f0.svg",
+      "url": "inline-svg:17396080395fd0f0"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "b018629b13db42c2",
+      "kind": "image",
+      "name": "svg-35",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/b018629b13db42c2.svg",
+      "url": "inline-svg:b018629b13db42c2"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "a30aba68fd455ca3",
+      "kind": "image",
+      "name": "svg-36",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/a30aba68fd455ca3.svg",
+      "url": "inline-svg:a30aba68fd455ca3"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "033d4340e671bc81",
+      "kind": "image",
+      "name": "svg-37",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/033d4340e671bc81.svg",
+      "url": "inline-svg:033d4340e671bc81"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "9e6ce8eaf3cb49be",
+      "kind": "image",
+      "name": "svg-38",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9e6ce8eaf3cb49be.svg",
+      "url": "inline-svg:9e6ce8eaf3cb49be"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "9d559594026b3c10",
+      "kind": "image",
+      "name": "svg-39",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9d559594026b3c10.svg",
+      "url": "inline-svg:9d559594026b3c10"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "a9f7d938208b644b",
+      "kind": "image",
+      "name": "svg-40",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/a9f7d938208b644b.svg",
+      "url": "inline-svg:a9f7d938208b644b"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "e55c129a9305e605",
+      "kind": "image",
+      "name": "svg-41",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/e55c129a9305e605.svg",
+      "url": "inline-svg:e55c129a9305e605"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "932440ca22c63ded",
+      "kind": "image",
+      "name": "svg-42",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/932440ca22c63ded.svg",
+      "url": "inline-svg:932440ca22c63ded"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "3f86cfd93be38c5d",
+      "kind": "image",
+      "name": "svg-43",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/3f86cfd93be38c5d.svg",
+      "url": "inline-svg:3f86cfd93be38c5d"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "67d428dc24041737",
+      "kind": "image",
+      "name": "svg-44",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/67d428dc24041737.svg",
+      "url": "inline-svg:67d428dc24041737"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "d2916d51489389dc",
+      "kind": "image",
+      "name": "svg-45",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/d2916d51489389dc.svg",
+      "url": "inline-svg:d2916d51489389dc"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "36b17855f3a68a2a",
+      "kind": "image",
+      "name": "svg-46",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/36b17855f3a68a2a.svg",
+      "url": "inline-svg:36b17855f3a68a2a"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "69909bea5030ea51",
+      "kind": "image",
+      "name": "svg-47",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/69909bea5030ea51.svg",
+      "url": "inline-svg:69909bea5030ea51"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "838d9f38bd55f1d9",
+      "kind": "image",
+      "name": "svg-48",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/838d9f38bd55f1d9.svg",
+      "url": "inline-svg:838d9f38bd55f1d9"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "2a0141ff2231e588",
+      "kind": "image",
+      "name": "svg-49",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/2a0141ff2231e588.svg",
+      "url": "inline-svg:2a0141ff2231e588"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "eb89e9ff3e99237a",
+      "kind": "image",
+      "name": "svg-50",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/eb89e9ff3e99237a.svg",
+      "url": "inline-svg:eb89e9ff3e99237a"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "9cce20ba492bfb02",
+      "kind": "image",
+      "name": "svg-51",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/9cce20ba492bfb02.svg",
+      "url": "inline-svg:9cce20ba492bfb02"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "f513b11c5cd1602d",
+      "kind": "image",
+      "name": "svg-52",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/f513b11c5cd1602d.svg",
+      "url": "inline-svg:f513b11c5cd1602d"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "1a7551a488c7f346",
+      "kind": "image",
+      "name": "svg-53",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/1a7551a488c7f346.svg",
+      "url": "inline-svg:1a7551a488c7f346"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "490f6f815cf3f652",
+      "kind": "image",
+      "name": "svg-54",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/490f6f815cf3f652.svg",
+      "url": "inline-svg:490f6f815cf3f652"
+    },
+    {
+      "contentType": "image/svg+xml",
+      "id": "5770229acbd88a55",
+      "kind": "image",
+      "name": "svg-55",
+      "path": "C:\\Users\\ADMIN\\AppData\\Local\\Temp/browser-use/assets/fc7d01b8-1681-4cd5-b37c-4af59ef7fbc6/5770229acbd88a55.svg",
+      "url": "inline-svg:5770229acbd88a55"
+    }
+  ],
+  "failures": [
+    {
+      "contentType": "text/html",
+      "id": "25070826fd8ccb8b",
+      "name": "https://www.hustlyspace.com/",
+      "reason": "Asset response type text/html is not valid for image",
+      "url": "https://www.hustlyspace.com/"
+    }
+  ]
+}

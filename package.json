@@ -1,0 +1,31 @@
+{
+  "name": "hustly-career-prototype",
+  "version": "0.3.0",
+  "description": "Hustly clone extended with activity-based initial talent screening and linked employer roles.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.mjs",
+    "build": "vite build",
+    "build:demo": "node scripts/build-demo.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:ui": "node scripts/check-ui.mjs",
+    "check:demo": "node scripts/check-ui.mjs --static",
+    "video:record": "node scripts/record-walkthrough.mjs",
+    "start": "node server/index.mjs --production",
+    "test": "node --test server/*.test.mjs",
+    "reset": "node server/reset.mjs",
+    "format": "prettier --write src server shared scripts package.json README.md docs/*.md"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "prettier": "^3.10.3",
+    "vite": "^6.0.0"
+  }
+}
