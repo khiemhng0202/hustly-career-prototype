@@ -7,6 +7,12 @@ import {
   careerView,
   careerAction,
 } from "../shared/career.mjs";
+import {
+  buildExplainInput,
+  ruleBasedExplanation,
+  DISCLAIMER,
+} from "../server/ai-explain.mjs";
+import precomputed from "../shared/ai-demo-explanations.json";
 const key = "hustly-public-prototype-v1";
 
 export function installDemoApi() {
@@ -72,6 +78,34 @@ export function installDemoApi() {
         localStorage.setItem(key, JSON.stringify(next));
         db = next;
         result = { ok: true };
+      } else if (route === "/career-ai/explain" && method === "POST") {
+        // No backend/key in the public demo: serve a precomputed explanation
+        // when one exists for this candidate + opportunity, otherwise rules.
+        const demoRole = headers.get("X-Demo-Role") || "student";
+        if (demoRole !== "employer")
+          throw Object.assign(
+            new Error("Chỉ doanh nghiệp liên kết mới xem giải thích AI."),
+            { status: 403 },
+          );
+        if (db.career.company.status !== "linked")
+          throw Object.assign(
+            new Error("Doanh nghiệp cần được Hustly duyệt liên kết trước."),
+            { status: 403 },
+          );
+        const view = careerView(db.career, "employer", body.opportunityId);
+        if (!view.candidates.some((c) => c.id === body.studentId))
+          throw Object.assign(new Error("Không tìm thấy ứng viên có thể xem."), {
+            status: 404,
+          });
+        const input = buildExplainInput(view, body.studentId, body.opportunityId);
+        const pre = precomputed[`${body.studentId}:${body.opportunityId}`];
+        result = pre
+          ? { ...pre, source: "ai-precomputed", disclaimer: DISCLAIMER, cached: false }
+          : {
+              ...ruleBasedExplanation(input),
+              disclaimer: DISCLAIMER,
+              cached: false,
+            };
       } else if (
         ["/settings", "/profile"].includes(route) &&
         method === "PATCH"

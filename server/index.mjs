@@ -1,6 +1,10 @@
 import { createApp } from "./app.mjs";
 import express from "express";
 import path from "node:path";
+// Load .env (ANTHROPIC_API_KEY, AI_MODEL) if present. No dependency; ignore if missing.
+try {
+  process.loadEnvFile();
+} catch {}
 const app = await createApp();
 const production = process.argv.includes("--production");
 if (production) {

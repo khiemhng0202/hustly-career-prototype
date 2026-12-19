@@ -23,6 +23,7 @@ import {
   Trophy,
   PlayCircle,
   RotateCcw,
+  Sparkles,
 } from "lucide-react";
 import {
   useApp,
@@ -522,6 +523,8 @@ export function Career() {
           {modal.type === "candidate" && (
             <CandidateDetail
               candidate={modal.candidate}
+              opportunityId={selectedOpportunity}
+              role={role}
               onEvidence={(evidence) =>
                 setModal({ type: "view-evidence", evidence })
               }
@@ -1345,6 +1348,13 @@ function Talent({ data, selected, select, setModal, run }) {
                 />
                 {s.shortlisted ? "Đã lưu" : "Lưu hồ sơ"}
               </button>
+              <button
+                type="button"
+                className="career-ai-btn"
+                onClick={() => setModal({ type: "candidate", candidate: s })}
+              >
+                <Sparkles size={16} /> Vì sao liên quan? · AI
+              </button>
               <Button
                 onClick={() => setModal({ type: "candidate", candidate: s })}
               >
@@ -2139,7 +2149,7 @@ function JobForm({ opportunity, linked, onSave }) {
   );
 }
 
-function CandidateDetail({ candidate: s, onEvidence }) {
+function CandidateDetail({ candidate: s, onEvidence, opportunityId, role }) {
   return (
     <div className="career-detail">
       <div className="career-title-with-icon">
@@ -2190,11 +2200,143 @@ function CandidateDetail({ candidate: s, onEvidence }) {
           </details>
         </section>
       ))}
+      {opportunityId && (
+        <AiExplain candidate={s} opportunityId={opportunityId} role={role} />
+      )}
       <Notice>
         Lịch sử cuộc thi phục vụ vòng hồ sơ. Những nhận xét về bản thân do sinh
         viên tự viết; doanh nghiệp tiếp tục technical review.
       </Notice>
     </div>
+  );
+}
+
+const aiBasisLabels = {
+  verified: "Đã xác nhận",
+  "self-declared": "Tự khai",
+  "self-reported": "Tự nhận xét",
+  "student-preference": "Mong muốn của sinh viên",
+};
+const aiSourceLabels = {
+  ai: "Tạo bởi AI",
+  "ai-precomputed": "AI tạo sẵn cho bản demo",
+  rules: "Giải thích theo quy tắc",
+};
+
+// AI match explanation: why this candidate's competition history is (or is not)
+// relevant to the opportunity being viewed. Every point cites real records.
+function AiExplain({ candidate, opportunityId, role }) {
+  const [state, setState] = useState({ status: "loading" });
+  const load = React.useCallback(() => {
+    setState({ status: "loading" });
+    const controller = new AbortController();
+    fetch("/api/career-ai/explain", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Demo-Role": role },
+      body: JSON.stringify({ studentId: candidate.id, opportunityId }),
+      signal: controller.signal,
+    })
+      .then(async (r) => {
+        const body = await r.json();
+        if (!r.ok) throw new Error(body.error || "Không tạo được giải thích.");
+        return body;
+      })
+      .then((body) => setState({ status: "done", body }))
+      .catch((e) => {
+        if (e.name !== "AbortError")
+          setState({ status: "error", message: e.message });
+      });
+    return controller;
+  }, [candidate.id, opportunityId, role]);
+  useEffect(() => {
+    const controller = load();
+    return () => controller.abort();
+  }, [load]);
+  const titleFor = (id) =>
+    candidate.evidence.find((e) => e.id === id)?.title || "Cuộc thi";
+  const body = state.body;
+  return (
+    <section className="career-ai-panel" aria-label="Giải thích liên quan · AI">
+      <div className="career-ai-head">
+        <h3>
+          <Sparkles size={16} /> Giải thích liên quan · AI
+        </h3>
+        {state.status === "done" && (
+          <span className="career-ai-source">
+            {aiSourceLabels[body.source] || "AI"}
+          </span>
+        )}
+      </div>
+      {state.status === "loading" && (
+        <p className="career-ai-muted">Đang tạo giải thích…</p>
+      )}
+      {state.status === "error" && (
+        <div className="career-ai-muted">
+          <p>Không tạo được giải thích: {state.message}</p>
+          <Button onClick={load}>Thử lại</Button>
+        </div>
+      )}
+      {state.status === "done" && (
+        <>
+          {body.summary && <p className="career-ai-summary">{body.summary}</p>}
+          {body.points.length ? (
+            <ul className="career-ai-points">
+              {body.points.map((p, i) => (
+                <li key={i}>
+                  <span className={"career-ai-basis " + p.basis}>
+                    {aiBasisLabels[p.basis] || p.basis}
+                  </span>
+                  <span className="career-ai-text">{p.text}</span>
+                  {p.evidenceIds.length > 0 && (
+                    <span className="career-ai-chips">
+                      {p.evidenceIds.map((id) => (
+                        <span className="career-ai-chip" key={id}>
+                          {titleFor(id)}
+                        </span>
+                      ))}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="career-ai-muted">
+              Chưa đủ dữ liệu cuộc thi để giải thích liên quan.
+            </p>
+          )}
+          {body.gaps?.length > 0 && (
+            <div className="career-ai-gaps">
+              <strong>Chưa thấy trong hồ sơ</strong>
+              <ul>
+                {body.gaps.map((g, i) => (
+                  <li key={i}>{g}</li>
+                ))}
+              </ul>
+            </div>
+          )}
+          <p className="career-ai-disclaimer">{body.disclaimer}</p>
+          <div className="career-card-actions">
+            <Button onClick={load}>Tạo lại</Button>
+          </div>
+        </>
+      )}
+      {candidate.match?.checks?.length > 0 && (
+        <details className="career-ai-criteria">
+          <summary>Tiêu chí cơ bản</summary>
+          <ul>
+            {candidate.match.checks.map((c, i) => (
+              <li key={i} className={c.matched ? "matched" : ""}>
+                {c.matched ? <Check size={14} /> : <X size={14} />}
+                <span>
+                  {c.label}
+                  <small>{c.source}</small>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
+    </section>
   );
 }
 

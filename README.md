@@ -29,10 +29,15 @@ Mở **http://127.0.0.1:3000/career**. Dùng hộp **Đang xem với vai** để
 4. Doanh nghiệp → **Khám phá ứng viên**: tìm theo cuộc thi, lọc thứ hạng hoặc kết quả đã xác nhận; xem hồ sơ, lưu và mời technical review.
 5. Sinh viên → **Đơn & lời mời**: đồng ý chia sẻ email và nhận lời. Kết thúc ở bước technical review của doanh nghiệp, **chưa phải đã được tuyển**.
 
+## Tính năng AI
+
+**Giải thích liên quan · AI** là tính năng AI chính. Khi doanh nghiệp liên kết xem ứng viên cho cơ hội trong **Cơ hội đang xem**, AI giải thích bằng tiếng Việt vì sao lịch sử cuộc thi liên quan hoặc chưa liên quan, mỗi ý dẫn bản ghi cuộc thi có thật. Không chấm điểm, không phần trăm phù hợp, không kết luận năng lực. Thiếu `ANTHROPIC_API_KEY` thì tự chuyển sang giải thích theo quy tắc tất định; bản công khai dùng giải thích tạo sẵn hoặc quy tắc và không chứa khóa. Chi tiết, rào chắn và cách chạy với khóa ở [Giải thích liên quan bằng AI](docs/AI-MATCH-EXPLANATION.md).
+
 ## Tài liệu
 
 - [Hướng dẫn ba vai](docs/USER-GUIDE.md)
 - [Phạm vi kỹ thuật và dữ liệu](docs/CAREER-IMPLEMENTATION.md)
+- [Giải thích liên quan bằng AI](docs/AI-MATCH-EXPLANATION.md)
 - [Video thao tác và cách tạo lại](docs/VIDEO-DEMO.md)
 - [Thiết kế v0.3 và nguồn skill](docs/DESIGN-SYSTEM.md)
 - [Bản clone ban đầu](docs/CLONE-README.md), [phạm vi khảo sát](docs/COVERAGE.md)

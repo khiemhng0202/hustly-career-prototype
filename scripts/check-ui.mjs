@@ -101,6 +101,22 @@ try {
     page.getByText("Chưa được sinh viên đồng ý chia sẻ", { exact: true }),
   ).toBeVisible();
   await page.getByRole("button", { name: "Close dialog" }).click();
+  // AI match explanation: panel renders, cites a real competition, shows the disclaimer.
+  await card.getByRole("button", { name: /Vì sao liên quan/ }).click();
+  const aiPanel = page.locator(".career-ai-panel");
+  await expect(aiPanel).toBeVisible();
+  await expect(
+    aiPanel.getByRole("heading", { name: /Giải thích liên quan/ }),
+  ).toBeVisible();
+  await expect(aiPanel.locator(".career-ai-disclaimer")).toHaveText(
+    /Không phải đánh giá năng lực/,
+  );
+  await expect(
+    aiPanel.locator(".career-ai-chip", {
+      hasText: "Campus Green Challenge 2026",
+    }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "Close dialog" }).click();
   await card.getByRole("button", { name: "Shortlist Minh Anh" }).click();
   await expect(
     card.getByRole("button", { name: "Shortlist Minh Anh" }),

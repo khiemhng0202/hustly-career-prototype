@@ -1446,3 +1446,159 @@ body:has(.career-root) {
     animation: none !important;
   }
 }
+
+/* AI match explanation */
+.career-ai-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border: 1px solid var(--cs-line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cs-accent);
+  font: inherit;
+  font-size: 13px;
+  cursor: pointer;
+}
+.career-ai-btn:hover {
+  border-color: var(--cs-accent);
+}
+.career-ai-panel {
+  margin-top: 18px;
+  padding: 16px;
+  border: 1px solid var(--cs-line);
+  border-radius: 12px;
+  background: var(--cs-panel);
+}
+.career-ai-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.career-ai-head h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--cs-accent);
+  font-size: 15px;
+}
+.career-ai-source {
+  font-size: 12px;
+  color: var(--cs-text);
+  opacity: 0.7;
+  border: 1px solid var(--cs-line);
+  border-radius: 999px;
+  padding: 2px 10px;
+  white-space: nowrap;
+}
+.career-ai-muted {
+  color: var(--cs-text);
+  opacity: 0.75;
+  margin: 8px 0;
+}
+.career-ai-summary {
+  margin: 0 0 12px;
+}
+.career-ai-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.career-ai-points > li {
+  display: grid;
+  gap: 6px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--cs-line);
+}
+.career-ai-points > li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.career-ai-basis {
+  justify-self: start;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--cs-line);
+  background: rgba(255, 255, 255, 0.04);
+}
+.career-ai-basis.verified {
+  color: #8fe3a9;
+  border-color: #8fe3a9;
+}
+.career-ai-basis.self-declared {
+  color: #ffd27d;
+  border-color: #ffd27d;
+}
+.career-ai-basis.self-reported {
+  color: var(--cs-accent);
+  border-color: var(--cs-accent);
+}
+.career-ai-basis.student-preference {
+  color: var(--cs-text);
+  opacity: 0.85;
+}
+.career-ai-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.career-ai-chip {
+  font-size: 12px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--cs-line);
+  background: var(--cs-bg);
+}
+.career-ai-gaps {
+  margin-top: 14px;
+}
+.career-ai-gaps ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.career-ai-disclaimer {
+  margin-top: 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--cs-text);
+  opacity: 0.7;
+}
+.career-ai-criteria {
+  margin-top: 12px;
+  border-top: 1px solid var(--cs-line);
+  padding-top: 10px;
+}
+.career-ai-criteria summary {
+  cursor: pointer;
+  font-size: 13px;
+  opacity: 0.8;
+}
+.career-ai-criteria ul {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.career-ai-criteria li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  opacity: 0.6;
+}
+.career-ai-criteria li.matched {
+  opacity: 1;
+}
+.career-ai-criteria li small {
+  display: block;
+  opacity: 0.7;
+}

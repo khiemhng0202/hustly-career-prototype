@@ -1,10 +1,17 @@
 import express from "express";
-import { randomUUID } from "node:crypto";
+import { randomUUID, createHash } from "node:crypto";
 import { mkdir, readFile, writeFile, rename } from "node:fs/promises";
 import path from "node:path";
 import { seed } from "./seed.mjs";
 import { applySurveyData } from "./survey-data.mjs";
 import { migrateCareer, careerView, careerAction } from "../shared/career.mjs";
+import {
+  buildExplainInput,
+  explainMatch,
+  validateExplanation,
+  ruleBasedExplanation,
+  DISCLAIMER,
+} from "./ai-explain.mjs";
 
 export async function createApp({
   dataFile = path.resolve(".local/data.json"),
@@ -36,6 +43,9 @@ export async function createApp({
   db = applySurveyData(db);
   db.career = migrateCareer(db.career);
   let writes = Promise.resolve();
+  // AI explanations cached in memory per studentId+opportunityId+hash(input);
+  // any edit to the evidence or opportunity changes the hash and invalidates it.
+  const aiCache = new Map();
   const save = () => {
     const serialized = JSON.stringify(db, null, 2);
     writes = writes.then(async () => {
@@ -99,6 +109,41 @@ export async function createApp({
     );
     await save();
     res.json({ ok: true });
+  });
+  app.post("/api/career-ai/explain", async (req, res) => {
+    // AI match explanation. Employer-only, linked-only; sees only the employer
+    // projection. Any AI failure degrades to the rule-based explanation, never 500.
+    const role = req.get("X-Demo-Role") || "student";
+    if (role !== "employer")
+      throw fail(403, "Chỉ doanh nghiệp liên kết mới xem giải thích AI.");
+    if (db.career.company.status !== "linked")
+      throw fail(403, "Doanh nghiệp cần được Hustly duyệt liên kết trước.");
+    const studentId = text(req.body.studentId, "studentId", 100);
+    const opportunityId = text(req.body.opportunityId, "opportunityId", 100);
+    const view = careerView(db.career, "employer", opportunityId);
+    if (!view.candidates.some((c) => c.id === studentId))
+      throw fail(404, "Không tìm thấy ứng viên có thể xem.");
+    const input = buildExplainInput(view, studentId, opportunityId);
+    const hash = createHash("sha256").update(JSON.stringify(input)).digest("hex");
+    const cacheKey = `${studentId}:${opportunityId}:${hash}`;
+    if (aiCache.has(cacheKey))
+      return res.json({ ...aiCache.get(cacheKey), cached: true });
+    let explanation;
+    try {
+      const apiKey = process.env.ANTHROPIC_API_KEY;
+      if (!apiKey) throw new Error("no key");
+      const raw = await explainMatch(input, {
+        apiKey,
+        model: process.env.AI_MODEL,
+      });
+      explanation = validateExplanation(raw, input);
+      if (!explanation.points.length) throw new Error("empty");
+    } catch {
+      explanation = ruleBasedExplanation(input);
+    }
+    const payload = { ...explanation, disclaimer: DISCLAIMER };
+    aiCache.set(cacheKey, payload);
+    res.json({ ...payload, cached: false });
   });
   app.post("/api/uploads", async (req, res) => {
     const allowed = {

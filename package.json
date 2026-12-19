@@ -12,6 +12,7 @@
     "check:ui": "node scripts/check-ui.mjs",
     "check:demo": "node scripts/check-ui.mjs --static",
     "video:record": "node scripts/record-walkthrough.mjs",
+    "ai:precompute": "node scripts/precompute-ai.mjs",
     "start": "node server/index.mjs --production",
     "test": "node --test server/*.test.mjs",
     "reset": "node server/reset.mjs",
